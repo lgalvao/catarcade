@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  background-color: #f8fafc;
+}
+
+body {
+  margin: 0;
+  display: block;
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Explicit fallback sizing to prevent huge icons if CSS takes a moment to load */
+svg {
+  display: inline-block;
+  vertical-align: middle;
+}
+.h-3 { height: 12px !important; }
+.w-3 { width: 12px !important; }
+.h-5 { height: 20px !important; }
+.w-5 { width: 20px !important; }
+.h-16 { height: 64px !important; }
+.w-16 { width: 64px !important; }

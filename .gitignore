@@ -1,0 +1,30 @@
+# Node
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+
+# Data (Raw and intermediate)
+data/itunes_arcade.json
+data/catalog_final.json
+# Note: Keeping data/appletv_support.json and data/mackenzie.json as they are manual inputs/important data
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+
+# Editor
+.vscode/
+!.vscode/extensions.json
